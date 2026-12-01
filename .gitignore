@@ -1,0 +1,14 @@
+# Configuracoes locais do Visual Studio Code
+/.vscode/
+
+# Instrucoes locais de desenvolvimento
+/.github/instructions/
+
+# Arquivos temporarios
+*.tmp
+*.bak
+*.log
+
+# Variaveis de ambiente
+.env
+.env.*
