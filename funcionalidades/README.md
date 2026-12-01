@@ -1,0 +1,2 @@
+# Sistema Operacional e Funcionalidades
+Referências sobre interação entre o ADVPL e o sistema operacional, incluindo execução de programas externos, diretórios temporários, controle de cursores e recursos auxiliares.
