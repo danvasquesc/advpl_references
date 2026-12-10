@@ -1,17 +1,21 @@
-// ==================================================
-// Função: aClone()
-// Objetivo: Criar uma cópia independente de um array.
-// Sintaxe: aClone(aOrigem)
-// Parâmetros:
-//      aOrigem - Array que será clonado.
-// Retorno: Novo array contendo os elementos do array original.
-// ==================================================
+/*/{Protheus.doc}
+Função: aClone()
+Objetivo: Criar uma cópia independente de um array.
+Sintaxe: aClone(aOrigem)
+Parâmetros:
+- aOrigem: Array que será clonado.
+Retorno: Novo array contendo os elementos do array original.
+Observações:
+- A atribuição direta com := compartilha a referência do array, em vez de criar uma cópia independente.
+- aClone() permite modificar o array clonado sem alterar os elementos do array original.
+- Objetos contidos no array podem continuar compartilhando referências.
+/*/
 
 #Include "Protheus.ch"
 
-// ==================================================
+// --------------------------------------------------
 // Exemplo 1: Clonando um array
-// ==================================================
+// --------------------------------------------------
 User Function zClone01()
     Local aArray := {}
     Local aOutro := {}
@@ -22,19 +26,12 @@ User Function zClone01()
     aAdd(aArray, "Gabriel")
     aAdd(aArray, "Fernando")
 
-    // Cria uma cópia independente do array
-    aOutro := aClone(aArray)
+    aOutro := aClone(aArray) // Cria uma cópia independente do array
 
-    // Altera o primeiro elemento do array clonado
-    aOutro[1] := "Dan Vasques"
+    aOutro[1] := "Dan Vasques" // Altera o primeiro elemento do array clonado
 
-    // Exibe o primeiro elemento de ambos os arrays
-    Alert(aArray[1] + " - " + aOutro[1])
+    Alert(aArray[1] + " - " + aOutro[1]) // Exibe o primeiro elemento de ambos os arrays
+    
     // Resultado esperado: Dan - Dan Vasques
 
 Return
-
-// Observações:
-// - A atribuição direta com := compartilha a referência do array, em vez de criar uma cópia independente.
-// - aClone() permite modificar o array clonado sem alterar os elementos do array original.
-// - Objetos contidos no array podem continuar compartilhando referências.

@@ -1,18 +1,25 @@
-// ==================================================
-// Função: Array()
-// Objetivo: Criar um array com dimensões predefinidas.
-// Sintaxe: Array(nDimensao1, nDimensao2, ...)
-// Parâmetros:
-//      nDimensao1 - Quantidade de elementos da primeira dimensão.
-//      nDimensao2 - Quantidade de elementos da segunda dimensão (opcional).
-// Retorno: Array com as dimensões informadas, inicializado com Nil.
-// ==================================================
+/*/{Protheus.doc}
+Função: Array()
+Objetivo: Criar um array com dimensões predefinidas.
+Sintaxe: Array(nDimensao1, nDimensao2, ...)
+Parâmetros:
+- nDimensao1: Quantidade de elementos da primeira dimensão.
+- nDimensao2: Quantidade de elementos da segunda dimensão (opcional).
+Retorno: Array com as dimensões informadas, inicializado com Nil.
+Observações:
+- Os índices de um array em ADVPL começam em 1.
+- As posições inicialmente recebem o valor Nil.
+- Array(2, 3) cria duas linhas com três posições cada.
+- Utilize Len() para consultar o tamanho do array.
+- Utilize aAdd() para adicionar novos elementos.
+- Utilize aSize() para redimensionar um array existente.
+/*/
 
 #Include "Protheus.ch"
 
-// ==================================================
+// --------------------------------------------------
 // Exemplo 1: Criando um array simples
-// ==================================================
+// --------------------------------------------------
 User Function zArray01()
     Local aDados := Array(3)
     Local nAtual := 0
@@ -24,20 +31,15 @@ User Function zArray01()
 
     // Percorre e exibe os elementos
     For nAtual := 1 To Len(aDados)
-
         MsgInfo("[" + cValToChar(nAtual) + "] " + aDados[nAtual], "Atenção")
-
     Next
 
-    // Resultado esperado:
-    // [1] Dan
-    // [2] Joao
-    // [3] Gustavo
+    // Resultado esperado: [1] Dan; [2] Joao; [3] Gustavo
 Return
 
-// ==================================================
+// --------------------------------------------------
 // Exemplo 2: Criando um array multidimensional
-// ==================================================
+// --------------------------------------------------
 User Function zArray02()
     Local aDadosMult := Array(2, 3)
     Local nAtual     := 0
@@ -48,20 +50,9 @@ User Function zArray02()
 
     // Percorre e exibe os dados
     For nAtual := 1 To Len(aDadosMult)
-
         MsgInfo("[" + cValToChar(nAtual) + "] " + aDadosMult[nAtual][1] + ", RG: " + aDadosMult[nAtual][2] + ", Idade: " + aDadosMult[nAtual][3], "Atenção")
-
     Next
-    // Resultado esperado:
-    // [1] Dan, RG: XXX, Idade: 23
-    // [2] Joao, RG: YYY, Idade: 33
+
+    // Resultado esperado: [1] Dan, RG: XXX, Idade: 23; [2] Joao, RG: YYY, Idade: 33
 
 Return
-
-// Observações:
-// - Os índices de um array em ADVPL começam em 1.
-// - As posições inicialmente recebem o valor Nil.
-// - Array(2, 3) cria duas linhas com três posições cada.
-// - Utilize Len() para consultar o tamanho do array.
-// - Utilize aAdd() para adicionar novos elementos.
-// - Utilize aSize() para redimensionar um array existente.
