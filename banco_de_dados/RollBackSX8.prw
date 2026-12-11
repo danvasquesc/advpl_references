@@ -2,8 +2,6 @@
 Função: RollBackSX8()
 Objetivo: Cancelar uma reserva de numeração realizada pelo GetSXENum().
 Sintaxe: RollBackSX8()
-Parâmetros: Não possui.
-Retorno: Não possui.
 Observações:
 - Trabalha em conjunto com GetSXENum() e ConfirmSX8().
 - Utilizada quando uma numeração reservada não será aproveitada.
@@ -26,7 +24,7 @@ User Function zRollSX01()
 
         cCodigo := GetSXENum("SA1", "A1_COD") // Reserva o próximo código do cadastro de clientes
 
-        ConOut("Código reservado: " + cCodigo) // Exibe o código reservado
+        ConOut("Código reservado: " + cCodigo)
 
         RollBackSX8() // Cancela a reserva da numeração
 
@@ -49,7 +47,9 @@ User Function zRollSX02()
 
         cCodigo := GetSXENum("SA1", "A1_COD") // Reserva o próximo código do cliente
 
-        // Realizar a inclusão do registro neste ponto. lGravou deve receber .T. somente se a gravação for realizada com sucesso.
+        // Realizar a inclusão do registro neste ponto.
+        // lGravou deve receber .T. somente se a gravação for realizada com sucesso.
+
         If lGravou
             ConfirmSX8() // Confirma a utilização da numeração
         Else

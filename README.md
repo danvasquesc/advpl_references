@@ -12,18 +12,6 @@
   <img src="https://img.shields.io/badge/Status-Em%20Desenvolvimento-success?style=flat-square" alt="Status" />
 </p>
 
-<p align="center">
-  <a href="https://github.com/danvasquesc/advpl_references/stargazers">
-    <img src="https://img.shields.io/github/stars/danvasquesc/advpl_references?style=flat-square" alt="GitHub Stars" />
-  </a>
-  <a href="https://github.com/danvasquesc/advpl_references/network/members">
-    <img src="https://img.shields.io/github/forks/danvasquesc/advpl_references?style=flat-square" alt="GitHub Forks" />
-  </a>
-  <a href="https://github.com/danvasquesc/advpl_references/commits/main/">
-    <img src="https://img.shields.io/github/last-commit/danvasquesc/advpl_references?style=flat-square" alt="Última atualização" />
-  </a>
-</p>
-
 ---
 
 ## Sobre o projeto
